@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vitalii Palikhov - Workshop 5</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Task 4: Responsive navigation bar -->
+  <header>
+    <h1>Vitalii Palikhov</h1>
+    <nav class="responsive-nav">
+      <button class="menu-toggle">&#9776; Menu</button>
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#photo">Photo</a></li>
+        <li><a href="#demo">Demo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Task 1: Responsive layout - two columns, one column on small screens -->
+    <section id="about">
+      <h2>About me</h2>
+      <div class="responsive-container">
+        <div class="column">
+          <h3>Studies</h3>
+          <p>First-year Business Information Technology student at Laurea University of
+            Applied Sciences in Helsinki. The autumn term covers web development,
+            business environments and professional communication in English.</p>
+        </div>
+        <div class="column">
+          <h3>Experience</h3>
+          <p>Over five years in the restaurant industry, the last of them as a restaurant
+            manager. Scheduling, purchasing, cost control and training new staff are the
+            parts I expect to carry over into project work.</p>
+        </div>
+      </div>
+      <p>On a screen narrower than 600 pixels the two columns above stack into one.</p>
+    </section>
+
+    <!-- Task 2: Responsive image -->
+    <section id="photo">
+      <h2>Responsive image</h2>
+      <img src="photo.jpg" alt="Portrait photo of Vitalii Palikhov" class="responsive-image">
+      <p>The image never grows wider than its container and keeps its proportions,
+        because the height is set to auto.</p>
+    </section>
+
+    <!-- Task 3: Media queries -->
+    <section id="demo">
+      <h2>Media query demo</h2>
+      <div class="media-query-box">Resize the window to see the effect</div>
+      <p>Light blue above 600 pixels, light coral at 600 pixels and below.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Copyright 2026 Vitalii Palikhov - Website development 2026, Laurea</p>
+  </footer>
+
+  <!-- Task 4: opens and closes the menu on small screens -->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navList = document.querySelector('.nav-list');
+
+    menuToggle.addEventListener('click', function () {
+      navList.classList.toggle('open');
+    });
+  </script>
+
+</body>
+</html>
