@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vitalii Palikhov - Workshop 6</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Own styles, loaded after Bootstrap so they win -->
+  <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Task 1: Responsive navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Vitalii Palikhov</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4" id="home">
+
+    <h1 class="mb-3">Workshop 6 - Bootstrap</h1>
+    <p class="lead">This page is built with Bootstrap 5.3 components instead of hand-written CSS.</p>
+
+    <!-- Task 5: Alerts -->
+    <div class="alert alert-warning" role="alert">
+      This is a warning alert&mdash;check it out!
+    </div>
+
+    <div class="alert alert-success" role="alert">
+      The same markup with <code>alert-success</code> instead of <code>alert-warning</code>.
+    </div>
+
+    <!-- Task 2: Grid layout - three columns, one column on small screens -->
+    <h2 class="mt-4 mb-3">Grid layout</h2>
+    <!-- The page is already inside a .container, and Bootstrap advises against
+         nesting one container in another, so the row sits directly in it. -->
+    <div class="row">
+      <div class="col-md-4 col-12">
+        <h5>Studies</h5>
+        <p>First-year Business Information Technology student at Laurea University of
+          Applied Sciences in Helsinki.</p>
+      </div>
+      <div class="col-md-4 col-12">
+        <h5>Work</h5>
+        <p>Shift manager in a restaurant, about thirty hours a week alongside full-time
+          studies.</p>
+      </div>
+      <div class="col-md-4 col-12">
+        <h5>Goal</h5>
+        <p>Implementation and coordination work in international IT projects, on the
+          business side rather than the developer side.</p>
+      </div>
+    </div>
+    <p class="text-muted">Below the medium breakpoint the three columns stack into one.</p>
+
+    <!-- Task 3: Buttons -->
+    <h2 class="mt-4 mb-3">Buttons</h2>
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-outline-primary">Outline</button>
+
+    <!-- Task 4: Card -->
+    <h2 class="mt-4 mb-3" id="about">Card</h2>
+    <div class="card" style="width: 18rem;">
+      <img src="photo.jpg" class="card-img-top" alt="Portrait photo of Vitalii Palikhov">
+      <div class="card-body">
+        <h5 class="card-title">Vitalii Palikhov</h5>
+        <p class="card-text">Business IT student in Helsinki with five years of restaurant
+          management behind him. Finnish, English and Russian.</p>
+        <a href="https://github.com/Nimfilheim" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+
+    <h2 class="mt-4 mb-3" id="contact">Contact</h2>
+    <p>Find the rest of the workshops on
+      <a href="https://github.com/Nimfilheim/website_dev_course_autumn_2026">GitHub</a>.</p>
+
+  </div>
+
+  <footer class="bg-light border-top py-3 text-center">
+    <p class="mb-0">Copyright 2026 Vitalii Palikhov - Website development 2026, Laurea</p>
+  </footer>
+
+  <!-- Bootstrap JavaScript - needed for the navbar toggler -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

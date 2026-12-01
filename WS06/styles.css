@@ -1,0 +1,28 @@
+/* Workshop 6 - Bootstrap
+   Vitalii Palikhov, Website development 2026
+
+   Bootstrap does almost all of the work on this page. These few rules are
+   loaded after it, so they override the framework where needed. */
+
+/* Keeps the portrait from stretching the 18rem card out of shape */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* The task asks for several buttons in a row - this keeps them apart
+   and lets them wrap on a narrow screen */
+.btn {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+/* Matches the colour used in the earlier workshops */
+.navbar-brand {
+  color: #b85042;
+  font-weight: bold;
+}
+
+.navbar-brand:hover {
+  color: #0e7c7b;
+}
